@@ -17,7 +17,7 @@
     "principio_activo": "Ambroxol, Teofilina",
     "concentracion": "0.150 g / 0.700 g por 100 ml",
     "via_administracion": "Oral",
-    "registro_sanitario": "8591 SSA VI",
+    "registro_sanitario": "85911NF SSA IV",
     "otros": "Forma farmacéutica: jarabe; Incluye pipeta dosificadora; Formato de venta: caja"
   },
   "receta_mx": "No",
@@ -87,7 +87,7 @@
     "estado": "verificado",
     "confianza": "alta",
     "encontrado_por": "gtin",
-    "notas": "Concentraciones leídas de la caja; registro sanitario y condición de venta (fracción VI, sin receta) de una ficha de farmacia. No se encontró un prospecto con dosis por edad ni contraindicaciones detalladas, por lo que las advertencias son mínimas; conviene completarlas con el instructivo.",
+    "notas": "Concentraciones leídas de la caja; condición de venta (fracción VI, sin receta) de una ficha de farmacia. Registro 85911NF SSA IV leído en dos fotos de la caja (7501300409584_3.jpg y 7501300409584_4.jpg) y vigente en el padrón de COFEPRIS (archivo del 2026-12-29); la caja dice «Su venta requiere receta médica». No se encontró un prospecto con dosis por edad ni contraindicaciones detalladas, por lo que las advertencias son mínimas; conviene completarlas con el instructivo.",
     "notas_imagenes": "3 fotos de tienda (525, 995 y 993 px): frente y dos ángulos de la caja; la de frente es de menor resolución.",
     "fecha": "2026-09-29",
     "sesion": 3

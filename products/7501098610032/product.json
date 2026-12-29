@@ -18,7 +18,7 @@
     "concentracion": "5 mg/1000 mg",
     "via_administracion": "Oral",
     "edad_etapa": "Adultos",
-    "registro_sanitario": "085M2015 SSA IV",
+    "registro_sanitario": "084M2015 SSA IV",
     "otros": "Formato de venta: caja con 28 tabletas; Requiere receta médica"
   },
   "receta_mx": "Sí",
@@ -72,13 +72,14 @@
   "fuentes": [
     "https://farmaciashdezsante.com/products/xigduo-xr-dapaglifozina-metformina-5-mg-1000-mg-caj-28-tab",
     "https://www.klyns.mx/xigduo-xr-5-mg-1000-mg-c-28-tabs/p",
-    "https://farmaenvios.com/p/xigduo-xr-51000-mg-28-tabletas-7501098610032"
+    "https://farmaenvios.com/p/xigduo-xr-51000-mg-28-tabletas-7501098610032",
+    "https://www.farmaciasespecializadas.com/media/catalog/product/7/5/7501098610032_4.jpg"
   ],
   "investigacion": {
     "estado": "verificado",
     "confianza": "alta",
     "encontrado_por": "gtin",
-    "notas": "GTIN y presentación confirmados en tiendas; la tienda de AstraZeneca no abrió (error de certificado). Registro sanitario tomado de una ficha de farmacia.",
+    "notas": "GTIN y presentación confirmados en tiendas; la tienda de AstraZeneca no abrió (error de certificado). Registro 084M2015 SSA IV leído en la foto del reverso de la caja, con el código de barras 7501098610032 a la vista (Farmacias Especializadas), y vigente en el padrón de COFEPRIS (archivo del 2026-12-29); el 085M2015 que tenía es de Controlip-Trilipix.",
     "notas_imagenes": "3 fotos de frente del empaque (tienda). Se descartó una foto con marca de agua de otra tienda.",
     "fecha": "2026-09-29"
   }

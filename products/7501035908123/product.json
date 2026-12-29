@@ -17,7 +17,6 @@
     "unidades_por_envase": 1,
     "edad_etapa": "Bebés",
     "genero": "Niña",
-    "registro_sanitario": "420M2014SSAIV",
     "otros": "Hipoalergénico; Tipo: talco para bebés"
   },
   "receta_mx": "No aplica",
@@ -48,13 +47,14 @@
   "url_oficial": "",
   "fuentes": [
     "https://www.farmalisto.com.mx/bebes/13263--talco-rosa-mennen-baby-magic-frasco-con-100-g-aseo-bebe-7501035908123.html",
-    "https://www.yza.mx/talco-mennen-baby-magic-nina-100-g/MXYZ_7501035908123.html"
+    "https://www.yza.mx/talco-mennen-baby-magic-nina-100-g/MXYZ_7501035908123.html",
+    "https://farmalisto.com.mx/112070-large_default/-talco-rosa-mennen-baby-magic-frasco-con-100-g-aseo-bebe.jpg"
   ],
   "investigacion": {
     "estado": "verificado",
     "confianza": "alta",
     "encontrado_por": "gtin",
-    "notas": "EAN 7501035908123 confirmado como Mennen Baby Magic Rosa 100 g (una farmacia lo nombra 'Niña'). No se encontró lista de ingredientes; el registro sanitario se tomó de una ficha de tienda. Sitios de Colgate/Mennen bloqueados (403).",
+    "notas": "EAN 7501035908123 confirmado como Mennen Baby Magic Rosa 100 g (una farmacia lo nombra 'Niña'). El reverso del envase (foto de Farmalisto) trae los ingredientes (Talc, Magnesium Stearate, Magnesium Carbonate, Parfum) y ningún registro sanitario: es un cosmético y no lo lleva. El 420M2014 que tenía es de Sunbuwell, un antidepresivo. Sitios de Colgate/Mennen bloqueados (403).",
     "notas_imagenes": "1 foto de tienda (frasco de frente, 1,000 px).",
     "fecha": "2026-09-29",
     "sesion": 4
