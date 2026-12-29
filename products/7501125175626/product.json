@@ -18,7 +18,7 @@
     "concentracion": "875 mg / 125 mg",
     "via_administracion": "Oral",
     "edad_etapa": "Adultos y niños de más de 12 años (40 kg o más)",
-    "registro_sanitario": "525M97 SSA",
+    "registro_sanitario": "395M94 SSA IV",
     "otros": "Formato de venta: caja con 14 tabletas; Toma cada 12 horas (BID)"
   },
   "receta_mx": "Sí",
@@ -71,13 +71,14 @@
   "url_oficial": "",
   "fuentes": [
     "https://www.vademecum.es/mexico/medicamento/1143733/amoxiclav-bid-tableta-875-mg-125-mg",
-    "https://www.fahorro.com/amoxiclav-bid-875-mg-125-mg-14-tabletas.html"
+    "https://www.fahorro.com/amoxiclav-bid-875-mg-125-mg-14-tabletas.html",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501125175626_1.jpg"
   ],
   "investigacion": {
     "estado": "verificado",
     "confianza": "alta",
     "encontrado_por": "gtin",
-    "notas": "Antibiótico con receta. Registro sanitario tomado de una base de medicamentos de México.",
+    "notas": "Antibiótico con receta. Registro 395M94 SSA IV leído en la foto del costado de la caja (Farmacias del Ahorro) y vigente en el padrón de COFEPRIS (archivo del 2026-12-29); el 525M97 que tenía no está en el padrón.",
     "notas_imagenes": "1 foto de frente de la caja (tienda). Otras fuentes no dieron imágenes válidas.",
     "fecha": "2026-09-29"
   }

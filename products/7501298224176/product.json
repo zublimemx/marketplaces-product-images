@@ -17,7 +17,7 @@
     "principio_activo": "Gabapentina, Tiamina, Cianocobalamina",
     "concentracion": "300 mg / 100 mg / 0.200 mg",
     "via_administracion": "Oral",
-    "registro_sanitario": "005M2016 SSA",
+    "registro_sanitario": "165M2018 SSA IV",
     "otros": "Forma farmacéutica: cápsula; Formato de venta: caja"
   },
   "receta_mx": "Sí",
@@ -59,13 +59,14 @@
   "url_oficial": "",
   "fuentes": [
     "https://prixz.com/c/gavindo-n-300-100-0-200mg-capsula-60/",
-    "https://www.farmaciasespecializadas.com/gavindo-n-300-100-0-200-mg-caj-cap-c-60.html"
+    "https://www.farmaciasespecializadas.com/gavindo-n-300-100-0-200-mg-caj-cap-c-60.html",
+    "https://www.farmaciasespecializadas.com/media/catalog/product/7/5/7501298224176_4_1.jpg"
   ],
   "investigacion": {
     "estado": "verificado",
     "confianza": "alta",
     "encontrado_por": "gtin",
-    "notas": "Indicación, advertencias y registro sanitario tomados de una ficha de farmacia; la fracción del registro no aparece completa.",
+    "notas": "Indicación y advertencias tomadas de una ficha de farmacia. Registro 165M2018 SSA IV leído en la foto del reverso de la caja (Farmacias Especializadas) y vigente en el padrón de COFEPRIS (archivo del 2026-12-29); el 005M2016 que tenía está revocado y es de Gavindo tabletas.",
     "notas_imagenes": "1 foto de frente (1600 px) de tienda; otra foto encontrada era de 480 px y se rechazó.",
     "fecha": "2026-09-29",
     "sesion": 3

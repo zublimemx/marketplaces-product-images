@@ -19,7 +19,7 @@
     "concentracion": "Diclofenaco 75 mg, vitamina B1 100 mg, vitamina B6 100 mg, vitamina B12 1 mg, lidocaína 20 mg por jeringa",
     "via_administracion": "Intramuscular",
     "edad_etapa": "Adultos",
-    "registro_sanitario": "79717 SSA",
+    "registro_sanitario": "022M2012 SSA IV",
     "otros": "Incluye agujas desechables: Sí; Formato de venta: Caja"
   },
   "receta_mx": "Sí",
@@ -70,7 +70,7 @@
     "estado": "verificado",
     "confianza": "alta",
     "encontrado_por": "gtin",
-    "notas": "Medicamento con receta. En ML hay varios catálogos equivalentes (MLM47560729, MLM40172155, MLM52121009) y no se pudo saber cuál es el principal, por eso catalogo_ml queda vacío. El registro 79717 SSA sale de la ficha de Vademecum para la solución inyectable; confirmar en el empaque.",
+    "notas": "Medicamento con receta. En ML hay varios catálogos equivalentes (MLM47560729, MLM40172155, MLM52121009) y no se pudo saber cuál es el principal, por eso catalogo_ml queda vacío. Registro 022M2012 SSA IV leído en la foto del reverso de la caja (7501298217659_4.jpg) y vigente en el padrón de COFEPRIS (archivo del 2026-12-29); el 79717 que tenía está cancelado.",
     "fecha": "2026-09-29",
     "notas_imagenes": "2 foto(s): 2 de fahorro.com (tienda). Se descartaron dos fotos con insignia \"3 JERINGAS\"."
   }

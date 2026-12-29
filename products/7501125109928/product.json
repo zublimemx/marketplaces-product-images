@@ -17,7 +17,7 @@
     "principio_activo": "Hidrocortisona, cloranfenicol, benzocaína",
     "concentracion": "Por ml: hidrocortisona 10 mg; cloranfenicol 25 mg; benzocaína 20 mg",
     "via_administracion": "Ótica",
-    "registro_sanitario": "63186SSA",
+    "registro_sanitario": "63183 SSA IV",
     "otros": "Condición de venta: con receta médica; Conservación: 15 a 30 °C"
   },
   "receta_mx": "Sí",
@@ -71,13 +71,14 @@
   "fuentes": [
     "https://farmalisto.com.mx/medicamentos-oticos/4481-soldrin-otico-solucion-frasco-gotero-con-10-ml-7501125109928.html",
     "https://www.yza.mx/soldrin-otico-10ml/MXYZ_7501125109928.html",
-    "https://www.farmaciasguadalajara.com/medicina/antibioticos/soldrin-otico-gotas--10-ml.-142859.html"
+    "https://www.farmaciasguadalajara.com/medicina/antibioticos/soldrin-otico-gotas--10-ml.-142859.html",
+    "https://farmalisto.com.mx/56338-large_default/soldrin-otico-solucion-frasco-gotero-con-10-ml.jpg"
   ],
   "investigacion": {
     "estado": "verificado",
     "confianza": "alta",
     "encontrado_por": "gtin",
-    "notas": "Concentraciones 10/25/20 mg por ml coinciden en dos fichas; otra ficha daba valores distintos y describía uso oftálmico (descartada). Una ficha lo marca sin receta y otra con receta: se asume con receta por contener antibiótico.",
+    "notas": "Concentraciones 10/25/20 mg por ml coinciden en dos fichas; otra ficha daba valores distintos y describía uso oftálmico (descartada). Una ficha lo marca sin receta y otra con receta: se asume con receta por contener antibiótico. Registro 63183 SSA IV leído en la foto del reverso del frasco (Farmalisto) y vigente en el padrón de COFEPRIS (archivo del 2026-12-29); el 63186 que tenía no está en el padrón.",
     "notas_imagenes": "2 fotos de tienda: frasco de frente (Farmacias del Ahorro, 1200 px) y frasco con código de barras (Yza, 1000 px).",
     "fecha": "2026-09-29",
     "sesion": 4

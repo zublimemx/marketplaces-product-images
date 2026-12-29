@@ -13,7 +13,7 @@
     "unidades_por_envase": 3,
     "principio_activo": "Cianocobalamina, dexametasona, lidocaína, piridoxina, tiamina",
     "via_administracion": "Inyectable",
-    "registro_sanitario": "083M84 SSA",
+    "registro_sanitario": "292M2007 SSA IV",
     "otros": "Contenido: 3 ampolletas de 1 ml + 3 ampolletas de 2 ml + 3 jeringas; Condición de venta: con receta médica; Indicación: enfermedades reumáticas inflamatorias"
   },
   "receta_mx": "Sí",
@@ -56,13 +56,14 @@
   "fuentes": [
     "https://prixz.com/c/combesteral-sol-inyeccion-ampolleta-6/",
     "https://farmalisto.com.mx/analgesicos/4620-combesteral-caja-con-3-ampolletas-1-de-1-ml-y-2-de-2-ml-y-3-jeringas-rx-7501125139543.html",
-    "https://www.chedraui.com.mx/solucion-inyectable-combesteral-3-ampolletas-1ml-3-ampolletas-2ml-y-3-jeringas-3217691/p"
+    "https://www.chedraui.com.mx/solucion-inyectable-combesteral-3-ampolletas-1ml-3-ampolletas-2ml-y-3-jeringas-3217691/p",
+    "https://farmalisto.com.mx/68623-large_default/combesteral-caja-con-3-ampolletas-1-de-1-ml-y-2-de-2-ml-y-3-jeringas-rx.jpg"
   ],
   "investigacion": {
     "estado": "verificado",
     "confianza": "alta",
     "encontrado_por": "gtin",
-    "notas": "No se encontraron concentraciones por ampolleta ni posología; se omitieron. Registro 083M84 SSA según una ficha (otra ficha trae número distinto). Una ficha mostraba 'cloruro de potasio' como principio activo, claramente un error de catálogo.",
+    "notas": "No se encontraron concentraciones por ampolleta ni posología; se omitieron. Registro 292M2007 SSA IV leído en la foto de un costado de la caja (Farmalisto) y vigente en el padrón de COFEPRIS (archivo del 2026-12-29); el 083M84 que tenía es de Corpotasin LP. Una ficha mostraba 'cloruro de potasio' como principio activo, claramente un error de catálogo.",
     "notas_imagenes": "2 fotos de tienda: caja de frente (Yza, 1000 px) y caja de tres cuartos (Claroshop, 1600 px). Se descartó una foto con rótulo naranja de la tienda.",
     "fecha": "2026-09-29",
     "sesion": 4

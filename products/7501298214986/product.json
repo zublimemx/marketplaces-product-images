@@ -18,7 +18,7 @@
     "concentracion": "50 mg/50 mg/50 mg/1 mg",
     "via_administracion": "Oral",
     "edad_etapa": "Adultos",
-    "registro_sanitario": "069M2000SSAIV",
+    "registro_sanitario": "85069 SSA IV",
     "otros": "Formato de venta: Unidad"
   },
   "receta_mx": "Revisar",
@@ -83,13 +83,14 @@
   "fuentes": [
     "https://farmalisto.com.mx/analgesicos/5619-dolo-neurobion-forte-caja-con-10-tabletas-7501298214986.html",
     "https://grupofarmapronto.com/producto/dolo-neurobion-forte-tabletas-c-10/",
-    "https://www.farmaciasespecializadas.com/media/catalog/product/7/5/7501298214986_1.jpg"
+    "https://www.farmaciasespecializadas.com/media/catalog/product/7/5/7501298214986_1.jpg",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501298214986_1.jpg"
   ],
   "investigacion": {
     "estado": "verificado",
     "confianza": "alta",
     "encontrado_por": "gtin",
-    "notas": "GTIN y presentación de 10 tabletas confirmados. El diclofenaco es un AINE; verificar si se clasifica como venta libre antes de publicar. El fabricante y el registro sanitario provienen de una sola farmacia en línea.",
+    "notas": "GTIN y presentación de 10 tabletas confirmados. El diclofenaco es un AINE; verificar si se clasifica como venta libre antes de publicar. El fabricante proviene de una sola farmacia en línea. Registro 85069 SSA IV leído en la foto del reverso de la caja (Farmacias del Ahorro) y vigente en el padrón de COFEPRIS (archivo del 2026-12-29); el 069M2000 que tenía es de Duciclon y está cancelado.",
     "fecha": "2026-09-29",
     "notas_imagenes": "4 foto(s), origen tienda: 4 de farmaciasespecializadas.com (7501298214986_1.jpg, 7501298214986_2.jpg, 7501298214986_3.jpg, 7501298214986_4.jpg; 1000 px). Revisadas en hoja de contacto: producto y presentación correctos, sin logotipos de tienda ni precios. Aviso: grupofarmapronto lista fabricante \"Merck OTC\"; la ficha dice \"Merck Sharp & Dohme de México\" (revisar)."
   }
